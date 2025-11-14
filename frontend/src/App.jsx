@@ -1,21 +1,25 @@
-import { BrowserRouter, Routes,Route } from 'react-router';
-import RegisterPage from './pages/RegisterPage';
-import LoginPage from './pages/LoginPage';
+import { BrowserRouter, Routes, Route } from "react-router"
+import LoginPage from "./pages/LoginPage";
+import RegisterPage from "./pages/RegisterPage";
+import { AuthProvider } from "./context/AuthContext";
+
 
 function App() {
   return (
+    <AuthProvider>
     <BrowserRouter>
       <Routes>
-        <Route path="/" element={<h1>Home Page</h1>}/>
-        <Route path="/login" element={<h1><LoginPage/></h1>}/>
-        <Route path="/register" element={<h1><RegisterPage/></h1>}/>
-        <Route path="/profile" element={<h1>Profile</h1>}/>
-        <Route path="/products" element={<h1>Products</h1>}/>
-        <Route path="/add-products" element={<h1>Add Products</h1>}/>
-        <Route path="/update-products" element={<h1>Update Products</h1>}/>
+        <Route path="/" element={<h1>Home Page</h1>} />
+        <Route path="/login" element={<LoginPage/>} />
+        <Route path="/register" element={<RegisterPage/>} />
+        <Route path="/profile" element={<h1>Profile</h1>} />
+        <Route path="/products" element={<h1>Products</h1>} />
+        <Route path="/add-product" element={<h1>Add Product</h1>} />
+        <Route path="/id" element={<h1>Update Product</h1>} />
       </Routes>
     </BrowserRouter>
-  )
+    </AuthProvider>
+  );
 }
 
-export default App
+export default App;
