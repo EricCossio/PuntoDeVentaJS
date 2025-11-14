@@ -83,3 +83,4 @@ function ResgisterPage() {
 }
 
 export default ResgisterPage;
+    

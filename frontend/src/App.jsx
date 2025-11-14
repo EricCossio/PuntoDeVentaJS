@@ -1,6 +1,7 @@
 import { BrowserRouter, Routes, Route } from "react-router"
 import LoginPage from "./pages/LoginPage";
 import RegisterPage from "./pages/RegisterPage";
+import HomePage from "./pages/HomePage";
 import { AuthProvider } from "./context/AuthContext";
 
 
@@ -9,7 +10,7 @@ function App() {
     <AuthProvider>
     <BrowserRouter>
       <Routes>
-        <Route path="/" element={<h1>Home Page</h1>} />
+        <Route path="/" element={<HomePage/>} />
         <Route path="/login" element={<LoginPage/>} />
         <Route path="/register" element={<RegisterPage/>} />
         <Route path="/profile" element={<h1>Profile</h1>} />
