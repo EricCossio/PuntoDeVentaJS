@@ -15,6 +15,9 @@ const productSchema = new mongoose.Schema(
             type:String,
             required:true
         },
+        codigo:{
+            type: String,
+        },
         quantity:{
             type: Number,
             default:0,
